@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prof. Tran Manh Cuong - Semiconductor Physics & Materials</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .hero-bg {
+            background: linear-gradient(135deg, #030b1e 0%, #081a3e 50%, #0d285c 100%);
+            background-image: radial-gradient(circle at 80% 20%, rgba(13, 110, 253, 0.15) 0%, transparent 40%),
+                              radial-gradient(circle at 20% 80%, rgba(0, 180, 216, 0.1) 0%, transparent 40%);
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-slate-800">
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="hero-bg text-white border-b border-slate-800 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Logo -->
+            <div class="flex items-center gap-3">
+                <div class="bg-gradient-to-r from-amber-500 to-amber-600 text-slate-950 font-black text-2xl px-3 py-1.5 rounded shadow-lg">TNC</div>
+                <div>
+                    <h1 class="font-bold tracking-wide text-lg text-white leading-tight">TRAN MANH CUONG</h1>
+                    <p class="text-xs text-amber-400 font-medium tracking-wider">Semiconductor Physics & Engineering</p>
+                </div>
+            </div>
+
+            <!-- Nav Links -->
+            <nav class="hidden lg:flex items-center space-x-6 text-sm font-medium">
+                <a href="#" class="text-amber-400 border-b-2 border-amber-400 pb-1">HOME</a>
+                <a href="#" class="hover:text-amber-400 transition">ABOUT</a>
+                <a href="#" class="hover:text-amber-400 transition">RESEARCH</a>
+                <a href="#" class="hover:text-amber-400 transition">PUBLICATIONS</a>
+                <a href="#" class="hover:text-amber-400 transition">PRODUCTS</a>
+                <a href="#" class="hover:text-amber-400 transition">GROUP</a>
+                <a href="#" class="hover:text-amber-400 transition">SEMINAR & EVENTS</a>
+                <a href="#" class="hover:text-amber-400 transition">NEWS</a>
+                <a href="#" class="hover:text-amber-400 transition">CONTACT</a>
+            </nav>
+
+            <!-- Language & Search -->
+            <div class="flex items-center space-x-4 text-sm">
+                <button class="flex items-center gap-1.5 hover:text-amber-400">
+                    <i class="fa-solid fa-globe"></i>
+                    <span>EN</span>
+                    <i class="fa-solid fa-chevron-down text-xs"></i>
+                </button>
+                <button class="hover:text-amber-400"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero-bg text-white py-12 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+            <!-- Profile Image -->
+            <div class="lg:col-span-3 flex justify-center">
+                <div class="relative w-56 h-56 rounded-full p-1 bg-gradient-to-tr from-amber-400 via-blue-500 to-amber-200 shadow-2xl">
+                    <img src="https://via.placeholder.com/250x250/0f172a/ffffff?text=Prof.+Cuong" alt="Prof. Tran Manh Cuong" class="w-full h-full object-cover rounded-full">
+                </div>
+            </div>
+
+            <!-- Profile Info -->
+            <div class="lg:col-span-5 space-y-4 text-center lg:text-left">
+                <div>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">PROF. TRAN MANH CUONG</h2>
+                    <p class="text-xl text-amber-400 font-semibold mt-1">Semiconductor Physics & Materials</p>
+                </div>
+                
+                <ul class="space-y-2 text-sm text-slate-300">
+                    <li class="flex items-center justify-center lg:justify-start gap-2.5">
+                        <i class="fa-solid fa-id-card text-amber-400"></i>
+                        <span>Associate Professor (PGS)</span>
+                    </li>
+                    <li class="flex items-center justify-center lg:justify-start gap-2.5">
+                        <i class="fa-solid fa-building-columns text-amber-400"></i>
+                        <span>Hanoi National University of Education</span>
+                    </li>
+                    <li class="flex items-center justify-center lg:justify-start gap-2.5">
+                        <i class="fa-solid fa-atom text-amber-400"></i>
+                        <span>Faculty of Physics</span>
+                    </li>
+                    <li class="flex items-center justify-center lg:justify-start gap-2.5">
+                        <i class="fa-solid fa-users text-amber-400"></i>
+                        <span>Group Leader / Head of Semiconductor Physics & Engineering</span>
+                    </li>
+                </ul>
+
+                <div class="flex flex-wrap justify-center lg:justify-start gap-3 pt-2">
+                    <a href="#" class="bg-amber-400 hover:bg-amber-500 text-slate-950 font-bold px-5 py-2.5 rounded-lg shadow-md transition flex items-center gap-2 text-sm">
+                        CURRICULUM VITAE
+                    </a>
+                    <a href="#" class="border border-slate-400 hover:border-amber-400 hover:text-amber-400 font-semibold px-5 py-2.5 rounded-lg transition flex items-center gap-2 text-sm">
+                        <i class="fa-regular fa-envelope"></i> CONTACT ME
+                    </a>
+                </div>
+            </div>
+
+            <!-- Quote & Tech Graphic -->
+            <div class="lg:col-span-4 flex flex-col justify-between h-full space-y-6">
+                <div class="bg-slate-900/60 backdrop-blur border border-slate-800 p-6 rounded-2xl relative">
+                    <i class="fa-solid fa-quote-left text-4xl text-amber-400/30 absolute top-4 left-4"></i>
+                    <p class="text-lg text-slate-200 font-medium relative z-10 italic pl-6">
+                        From Physics to Materials – Devices – Applications for a <span class="text-amber-400 font-bold not-italic">better life</span>
+                    </p>
+                </div>
+                <div class="rounded-xl overflow-hidden border border-slate-700/50 shadow-lg h-36">
+                    <img src="https://via.placeholder.com/400x150/0b1329/38bdf8?text=Semiconductor+Wafer+Graphics" alt="Wafer Graphic" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- METRICS / STATS BAR -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-6 relative z-20">
+        <div class="bg-white rounded-2xl shadow-xl border border-slate-200/80 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 divide-x divide-y md:divide-y-0 divide-slate-100 p-2">
+            <div class="p-4 text-center">
+                <i class="fa-solid fa-book-open text-blue-600 text-2xl mb-1"></i>
+                <div class="text-2xl font-black text-slate-900">80+</div>
+                <div class="text-xs text-slate-500 font-medium">PUBLICATIONS<br>(Scopus / WoS)</div>
+            </div>
+            <div class="p-4 text-center">
+                <i class="fa-solid fa-quote-right text-blue-600 text-2xl mb-1"></i>
+                <div class="text-2xl font-black text-slate-900">600+</div>
+                <div class="text-xs text-slate-500 font-medium">CITATIONS</div>
+            </div>
+            <div class="p-4 text-center">
+                <i class="fa-solid fa-user-group text-blue-600 text-2xl mb-1"></i>
+                <div class="text-2xl font-black text-slate-900">15+</div>
+                <div class="text-xs text-slate-500 font-medium">PROJECTS</div>
+            </div>
+            <div class="p-4 text-center">
+                <i class="fa-solid fa-microchip text-blue-600 text-2xl mb-1"></i>
+                <div class="text-2xl font-black text-slate-900">20+</div>
+                <div class="text-xs text-slate-500 font-medium">PRODUCTS & DEVICES</div>
+            </div>
+            <div class="p-4 text-center">
+                <i class="fa-solid fa-graduation-cap text-blue-600 text-2xl mb-1"></i>
+                <div class="text-2xl font-black text-slate-900">30+</div>
+                <div class="text-xs text-slate-500 font-medium">STUDENTS SUPERVISED</div>
+            </div>
+            <div class="p-4 text-center">
+                <i class="fa-regular fa-calendar-days text-blue-600 text-2xl mb-1"></i>
+                <div class="text-2xl font-black text-slate-900">10+</div>
+                <div class="text-xs text-slate-500 font-medium">SEMINARS / YEAR</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN DASHBOARD CONTENT -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+            <!-- Card 1: Research Highlights -->
+            <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200/80 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <i class="fa-solid fa-atom text-blue-600 text-lg"></i>
+                        <h3 class="font-bold text-slate-900 text-sm tracking-wide uppercase">Research Highlights</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-center gap-3 p-1.5 rounded-lg hover:bg-slate-50 transition">
+                            <img src="https://via.placeholder.com/48x48/0f172a/ffffff" class="w-12 h-12 rounded-lg object-cover">
+                            <div>
+                                <h4 class="font-semibold text-xs text-blue-900 leading-snug">Semiconductor Materials</h4>
+                                <p class="text-[11px] text-slate-500">Thin films, 2D materials, Perovskites</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3 p-1.5 rounded-lg hover:bg-slate-50 transition">
+                            <img src="https://via.placeholder.com/48x48/0f172a/ffffff" class="w-12 h-12 rounded-lg object-cover">
+                            <div>
+                                <h4 class="font-semibold text-xs text-blue-900 leading-snug">Semiconductor Devices</h4>
+                                <p class="text-[11px] text-slate-500">Sensors, Photodetectors, Electronics</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3 p-1.5 rounded-lg hover:bg-slate-50 transition">
+                            <img src="https://via.placeholder.com/48x48/0f172a/ffffff" class="w-12 h-12 rounded-lg object-cover">
+                            <div>
+                                <h4 class="font-semibold text-xs text-blue-900 leading-snug">Radiation & X-ray Detection</h4>
+                                <p class="text-[11px] text-slate-500">Detectors, Dosimetry, Imaging</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3 p-1.5 rounded-lg hover:bg-slate-50 transition">
+                            <img src="https://via.placeholder.com/48x48/0f172a/ffffff" class="w-12 h-12 rounded-lg object-cover">
+                            <div>
+                                <h4 class="font-semibold text-xs text-blue-900 leading-snug">Plasma & Applied Physics</h4>
+                                <p class="text-[11px] text-slate-500">Cold Plasma Jet, Applications</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <a href="#" class="mt-4 border border-blue-200 text-blue-600 hover:bg-blue-50 font-semibold text-xs py-2 rounded-lg text-center block transition">
+                    VIEW ALL RESEARCH <i class="fa-solid fa-arrow-right text-[10px] ml-1"></i>
+                </a>
+            </div>
+
+            <!-- Card 2: Latest Publications -->
+            <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200/80 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="flex items-center gap-2">
+                            <i class="fa-regular fa-file-lines text-blue-600 text-lg"></i>
+                            <h3 class="font-bold text-slate-900 text-sm tracking-wide uppercase">Latest Publications</h3>
+                        </div>
+                        <a href="#" class="text-[11px] text-blue-600 font-medium hover:underline">View all &rarr;</a>
+                    </div>
+                    <div class="space-y-3.5 text-xs">
+                        <div class="border-b border-slate-100 pb-2.5">
+                            <h4 class="font-semibold text-slate-800 leading-snug hover:text-blue-600 cursor-pointer">High-Performance Perovskite X-ray Detectors with Low Detection Limit</h4>
+                            <div class="flex items-center justify-between mt-1 text-[10px] text-slate-500">
+                                <span>Sensors and Actuators A: Physical, 2024</span>
+                                <div class="flex gap-1">
+                                    <span class="bg-slate-100 px-1.5 py-0.5 rounded font-mono text-blue-600">DOI</span>
+                                    <span class="bg-slate-100 px-1.5 py-0.5 rounded"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="border-b border-slate-100 pb-2.5">
+                            <h4 class="font-semibold text-slate-800 leading-snug hover:text-blue-600 cursor-pointer">Helical Antenna Design for 300 MHz Band: Simulation and Measurement</h4>
+                            <div class="flex items-center justify-between mt-1 text-[10px] text-slate-500">
+                                <span>Progress In Electromagnetics Research, 2024</span>
+                                <div class="flex gap-1">
+                                    <span class="bg-slate-100 px-1.5 py-0.5 rounded font-mono text-blue-600">DOI</span>
+                                    <span class="bg-slate-100 px-1.5 py-0.5 rounded"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-slate-800 leading-snug hover:text-blue-600 cursor-pointer">Cold Atmospheric Plasma Jet for Biomedical Applications</h4>
+                            <div class="flex items-center justify-between mt-1 text-[10px] text-slate-500">
+                                <span>Plasma Science and Technology, 2023</span>
+                                <div class="flex gap-1">
+                                    <span class="bg-slate-100 px-1.5 py-0.5 rounded font-mono text-blue-600">DOI</span>
+                                    <span class="bg-slate-100 px-1.5 py-0.5 rounded"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <a href="#" class="mt-4 border border-blue-200 text-blue-600 hover:bg-blue-50 font-semibold text-xs py-2 rounded-lg text-center block transition">
+                    VIEW ALL PUBLICATIONS <i class="fa-solid fa-arrow-right text-[10px] ml-1"></i>
+                </a>
+            </div>
+
+            <!-- Card 3: Featured Products / Devices -->
+            <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200/80 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-box text-blue-600 text-lg"></i>
+                            <h3 class="font-bold text-slate-900 text-sm tracking-wide uppercase">Featured Products</h3>
+                        </div>
+                        <a href="#" class="text-[11px] text-blue-600 font-medium hover:underline">View all &rarr;</a>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-center gap-3 p-1 rounded-lg hover:bg-slate-50 transition">
+                            <img src="https://via.placeholder.com/48x48/0f172a/ffffff" class="w-11 h-11 rounded-lg object-cover">
+                            <div>
+                                <h4 class="font-semibold text-xs text-slate-900">Helical Antenna 300 MHz</h4>
+                                <p class="text-[11px] text-slate-500">Design – Simulation – Fabrication</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3 p-1 rounded-lg hover:bg-slate-50 transition">
+                            <img src="https://via.placeholder.com/48x48/0f172a/ffffff" class="w-11 h-11 rounded-lg object-cover">
+                            <div>
+                                <h4 class="font-semibold text-xs text-slate-900">Cold Plasma Jet System</h4>
+                                <p class="text-[11px] text-slate-500">Design and Applications</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3 p-1 rounded-lg hover:bg-slate-50 transition">
+                            <img src="https://via.placeholder.com/48x48/0f172a/ffffff" class="w-11 h-11 rounded-lg object-cover">
+                            <div>
+                                <h4 class="font-semibold text-xs text-slate-900">Semiconductor X-ray Detector</h4>
+                                <p class="text-[11px] text-slate-500">Prototype & Measurement</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3 p-1 rounded-lg hover:bg-slate-50 transition">
+                            <img src="https://via.placeholder.com/48x48/0f172a/ffffff" class="w-11 h-11 rounded-lg object-cover">
+                            <div>
+                                <h4 class="font-semibold text-xs text-slate-900">Radiation Measurement System</h4>
+                                <p class="text-[11px] text-slate-500">Portable – Low cost – High sensitivity</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <a href="#" class="mt-4 border border-blue-200 text-blue-600 hover:bg-blue-50 font-semibold text-xs py-2 rounded-lg text-center block transition">
+                    VIEW ALL PRODUCTS <i class="fa-solid fa-arrow-right text-[10px] ml-1"></i>
+                </a>
+            </div>
+
+            <!-- Card 4: Upcoming Events -->
+            <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200/80 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="flex items-center gap-2">
+                            <i class="fa-regular fa-calendar text-blue-600 text-lg"></i>
+                            <h3 class="font-bold text-slate-900 text-sm tracking-wide uppercase">Upcoming Events</h3>
+                        </div>
+                        <a href="#" class="text-[11px] text-blue-600 font-medium hover:underline">View calendar &rarr;</a>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-start gap-3 border-b border-slate-100 pb-2.5">
+                            <div class="bg-slate-100 rounded-lg p-2 text-center min-w-[42px]">
+                                <div class="text-base font-bold text-slate-900 leading-none">20</div>
+                                <div class="text-[9px] font-semibold text-slate-500 uppercase mt-0.5">AUG</div>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-xs text-slate-900">Semiconductor Physics Seminar</h4>
+                                <p class="text-[11px] text-slate-500">Invited talk: Prof. Nguyen Van A</p>
+                                <p class="text-[10px] text-slate-400 mt-0.5">Room 505 – 14:00</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 border-b border-slate-100 pb-2.5">
+                            <div class="bg-slate-100 rounded-lg p-2 text-center min-w-[42px]">
+                                <div class="text-base font-bold text-slate-900 leading-none">05</div>
+                                <div class="text-[9px] font-semibold text-slate-500 uppercase mt-0.5">SEP</div>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-xs text-slate-900">Guest Lecture</h4>
+                                <p class="text-[11px] text-slate-500">Advanced Materials for Detectors</p>
+                                <p class="text-[10px] text-slate-400 mt-0.5">Room 505 – 09:00</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="bg-slate-100 rounded-lg p-2 text-center min-w-[42px]">
+                                <div class="text-base font-bold text-slate-900 leading-none">18</div>
+                                <div class="text-[9px] font-semibold text-slate-500 uppercase mt-0.5">SEP</div>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-xs text-slate-900">Research Group Meeting</h4>
+                                <p class="text-[11px] text-slate-500">Internal presentation</p>
+                                <p class="text-[10px] text-slate-400 mt-0.5">Room 505 – 13:30</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <a href="#" class="mt-4 border border-blue-200 text-blue-600 hover:bg-blue-50 font-semibold text-xs py-2 rounded-lg text-center block transition">
+                    VIEW ALL EVENTS <i class="fa-solid fa-arrow-right text-[10px] ml-1"></i>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- RESEARCH GROUP MEMBERS SECTION -->
+        <div class="mt-8 bg-white rounded-2xl p-6 shadow-sm border border-slate-200/80">
+            <div class="flex items-center justify-between mb-6">
+                <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-users text-blue-600 text-lg"></i>
+                    <h3 class="font-bold text-slate-900 text-sm tracking-wide uppercase">Our Research Group</h3>
+                </div>
+                <a href="#" class="text-xs text-blue-600 font-semibold hover:underline">VIEW ALL MEMBERS &rarr;</a>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-9 gap-4 text-center">
+                <!-- Leader -->
+                <div class="flex flex-col items-center">
+                    <img src="https://via.placeholder.com/80x80/0f172a/ffffff" class="w-16 h-16 rounded-full object-cover border-2 border-amber-400 shadow-sm mb-2">
+                    <span class="text-[10px] font-bold text-amber-600 uppercase tracking-wider">Leader</span>
+                    <h4 class="text-xs font-bold text-slate-900 leading-tight">Assoc. Prof.</h4>
+                    <p class="text-[11px] text-slate-600 font-medium">Tran Manh Cuong</p>
+                </div>
+                <!-- Member 1 -->
+                <div class="flex flex-col items-center">
+                    <img src="https://via.placeholder.com/80x80/0f172a/ffffff" class="w-16 h-16 rounded-full object-cover shadow-sm mb-2">
+                    <h4 class="text-xs font-semibold text-slate-900 mt-3">Dr. Le Van B</h4>
+                    <p class="text-[11px] text-slate-500">Researcher</p>
+                </div>
+                <!-- Member 2 -->
+                <div class="flex flex-col items-center">
+                    <img src="https://via.placeholder.com/80x80/0f172a/ffffff" class="w-16 h-16 rounded-full object-cover shadow-sm mb-2">
+                    <h4 class="text-xs font-semibold text-slate-900 mt-3">Dr. Pham Thi C</h4>
+                    <p class="text-[11px] text-slate-500">Researcher</p>
+                </div>
+                <!-- Member 3 -->
+                <div class="flex flex-col items-center">
+                    <img src="https://via.placeholder.com/80x80/0f172a/ffffff" class="w-16 h-16 rounded-full object-cover shadow-sm mb-2">
+                    <h4 class="text-xs font-semibold text-slate-900 mt-3">PhD. Student</h4>
+                    <p class="text-[11px] text-slate-500">Nguyen D</p>
+                </div>
+                <!-- Member 4 -->
+                <div class="flex flex-col items-center">
+                    <img src="https://via.placeholder.com/80x80/0f172a/ffffff" class="w-16 h-16 rounded-full object-cover shadow-sm mb-2">
+                    <h4 class="text-xs font-semibold text-slate-900 mt-3">PhD. Student</h4>
+                    <p class="text-[11px] text-slate-500">Tran E</p>
+                </div>
+                <!-- Member 5 -->
+                <div class="flex flex-col items-center">
+                    <img src="https://via.placeholder.com/80x80/0f172a/ffffff" class="w-16 h-16 rounded-full object-cover shadow-sm mb-2">
+                    <h4 class="text-xs font-semibold text-slate-900 mt-3">MSc. Student</h4>
+                    <p class="text-[11px] text-slate-500">Le F</p>
+                </div>
+                <!-- Member 6 -->
+                <div class="flex flex-col items-center">
+                    <img src="https://via.placeholder.com/80x80/0f172a/ffffff" class="w-16 h-16 rounded-full object-cover shadow-sm mb-2">
+                    <h4 class="text-xs font-semibold text-slate-900 mt-3">MSc. Student</h4>
+                    <p class="text-[11px] text-slate-500">Pham G</p>
+                </div>
+                <!-- Member 7 -->
+                <div class="flex flex-col items-center">
+                    <img src="https://via.placeholder.com/80x80/0f172a/ffffff" class="w-16 h-16 rounded-full object-cover shadow-sm mb-2">
+                    <h4 class="text-xs font-semibold text-slate-900 mt-3">MSc. Student</h4>
+                    <p class="text-[11px] text-slate-500">Do H</p>
+                </div>
+                <!-- Join Team Callout -->
+                <div class="flex flex-col items-center justify-center bg-blue-50/60 rounded-xl p-2 border border-dashed border-blue-200">
+                    <i class="fa-solid fa-users-rectangle text-blue-600 text-xl mb-1"></i>
+                    <h4 class="text-xs font-bold text-blue-900">Join our team</h4>
+                    <p class="text-[9px] text-slate-500 leading-tight mt-0.5">We are always looking for passionate students!</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-900 text-slate-400 text-xs py-6 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 text-center space-y-2">
+            <p>© 2026 Semiconductor Physics & Engineering Lab - Prof. Tran Manh Cuong.</p>
+            <p class="text-slate-500">Faculty of Physics, Hanoi National University of Education.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
